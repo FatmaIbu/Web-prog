@@ -1,0 +1,133 @@
+<div class="hero">
+    <div class="container">
+        <div class="row justify-content-between">
+            <div class="col-lg-5">
+                <div class="intro-excerpt">
+                    <h1>My Orders</h1>
+                    <p>Track and review your furniture orders.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="hero-img-wrap">
+                    <img src="../images/couch.png"
+                         class="img-fluid" alt="Furniture">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="untree_co-section">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-3 mb-4">
+
+                <div class="list-group">
+
+                    <a href="#profile"
+                    class="list-group-item list-group-item-action">
+                        My Profile
+                    </a>
+
+                    <a href="#orders"
+                    class="list-group-item list-group-item-action active">
+                        My Orders
+                    </a>
+
+                    <a href="#admin"
+                    class="list-group-item list-group-item-action account-admin-link d-none">
+                        Admin Dashboard
+                    </a>
+
+                    <a href="#shop"
+                    class="list-group-item list-group-item-action">
+                        Continue Shopping
+                    </a>
+
+                    <a href="#"
+                    class="list-group-item list-group-item-action text-danger account-logout d-none">
+                        Logout
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-9">
+
+                <div class="bg-white border rounded p-4">
+
+                    <h2 class="text-black mb-4">
+                        Order History
+                    </h2>
+
+                    <div id="orders-message" role="status"></div>
+
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+
+                            <thead>
+                                <tr>
+                                    <th>Order</th>
+                                    <th>Date</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="customer-orders">
+                                <tr>
+                                    <td colspan="5">
+                                        Loading orders...
+                                    </td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                </div>
+
+                <div id="order-details"
+                     class="bg-white border rounded p-4 mt-4 d-none">
+
+                    <div class="d-flex justify-content-between mb-4">
+                        <h3 id="order-details-title">
+                            Order Details
+                        </h3>
+
+                        <button type="button"
+                                id="close-order-details"
+                                class="btn btn-outline-black btn-sm">
+                            Close
+                        </button>
+                    </div>
+
+                    <p id="order-details-status"></p>
+
+                    <div class="table-responsive">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Quantity</th>
+                                    <th>Unit Price</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="order-details-items"></tbody>
+                        </table>
+                    </div>
+
+                    <h4 class="text-end" id="order-details-total"></h4>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

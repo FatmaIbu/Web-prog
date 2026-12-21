@@ -1,4 +1,3 @@
-
 <?php
 
 use OpenApi\Attributes as OA;
@@ -140,4 +139,30 @@ class OrderPaths
         ]
     )]
     public function delete(): void {}
+        #[OA\Get(
+        path: '/orders/me',
+        summary: 'Get authenticated customer orders',
+        description: 'Returns orders belonging to the authenticated user.',
+        tags: ['Orders'],
+        security: [['bearerAuth' => []]],
+        responses: [
+            new OA\Response(
+                response: 200,
+                description: 'Orders retrieved successfully',
+                content: new OA\JsonContent(
+                    type: 'array',
+                    items: new OA\Items(type: 'object')
+                )
+            ),
+            new OA\Response(
+                response: 401,
+                description: 'Unauthorized'
+            ),
+            new OA\Response(
+                response: 500,
+                description: 'Internal server error'
+            )
+        ]
+    )]
+    public function getMyOrders(): void {}
 }

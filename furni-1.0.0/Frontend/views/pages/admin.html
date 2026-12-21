@@ -1,0 +1,194 @@
+<div class="hero">
+    <div class="container">
+        <div class="row justify-content-between">
+
+            <div class="col-lg-5">
+                <div class="intro-excerpt">
+                    <h1>Admin Dashboard</h1>
+                    <p class="mb-4">
+                        Manage your FurniEra store,
+                        customers, products and orders.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="hero-img-wrap">
+                    <img src="../images/couch.png"
+                         class="img-fluid"
+                         alt="Furniture">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="container py-5">
+
+    <div id="admin-access-message"
+         class="alert d-none"
+         role="alert">
+    </div>
+
+    <div id="admin-panel" class="d-none">
+
+        <div class="row">
+
+            <!-- Sidebar -->
+            <div class="col-lg-3 mb-4">
+
+                <div class="bg-white border rounded p-3">
+
+                    <h5 class="mb-4">Store Management</h5>
+
+                    <div class="list-group" id="admin-menu">
+
+                        <button type="button"
+                                class="list-group-item list-group-item-action active"
+                                data-entity="dashboard">
+                            Dashboard
+                        </button>
+
+                        <button type="button"
+                                class="list-group-item list-group-item-action"
+                                data-entity="products">
+                            Products
+                        </button>
+
+                        <button type="button"
+                                class="list-group-item list-group-item-action"
+                                data-entity="categories">
+                            Categories
+                        </button>
+
+                        <button type="button"
+                                class="list-group-item list-group-item-action"
+                                data-entity="users">
+                            Users
+                        </button>
+
+                        <button type="button"
+                                class="list-group-item list-group-item-action"
+                                data-entity="orders">
+                            Orders
+                        </button>
+
+                        <button type="button"
+                                class="list-group-item list-group-item-action"
+                                data-entity="order-items">
+                            Order Items
+                        </button>
+
+                        <button type="button"
+                                class="list-group-item list-group-item-action"
+                                data-entity="reviews">
+                            Reviews
+                        </button>
+
+                        <a href="#shop"
+                           class="list-group-item list-group-item-action">
+                            Back to Store
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9">
+
+                <div id="admin-message"
+                     role="status">
+                </div>
+
+                <div id="admin-overview">
+
+                    <h2 class="mb-4">
+                        Store Overview
+                    </h2>
+
+                    <div class="row g-3"
+                         id="admin-statistics">
+                    </div>
+
+                </div>
+
+                <!-- Entity Management -->
+                <div id="admin-management"
+                     class="bg-white border rounded p-4 d-none">
+
+                    <div class="d-flex justify-content-between
+                                align-items-center flex-wrap gap-3 mb-4">
+
+                        <h2 id="admin-title" class="mb-0">
+                            Management
+                        </h2>
+
+                        <button type="button"
+                                id="admin-add"
+                                class="btn btn-primary">
+                            Add New
+                        </button>
+
+                    </div>
+
+                    <input type="search"
+                           id="admin-search"
+                           class="form-control mb-4"
+                           placeholder="Search records...">
+
+                    <div class="table-responsive">
+
+                        <table class="table table-hover align-middle">
+
+                            <thead id="admin-table-head">
+                            </thead>
+
+                            <tbody id="admin-table-body">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <!-- Create / Edit Form -->
+                <div id="admin-editor"
+                     class="bg-white border rounded p-4 mt-4 d-none">
+
+                    <h3 id="admin-editor-title"
+                        class="mb-4">
+                    </h3>
+
+                    <form id="admin-form">
+
+                        <div id="admin-form-fields">
+                        </div>
+
+                        <button type="submit"
+                                id="admin-save"
+                                class="btn btn-primary">
+                            Save Changes
+                        </button>
+
+                        <button type="button"
+                                id="admin-cancel"
+                                class="btn btn-outline-dark">
+                            Cancel
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
