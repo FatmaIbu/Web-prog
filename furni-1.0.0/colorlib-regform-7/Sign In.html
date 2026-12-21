@@ -4,87 +4,134 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="shortcut icon" href="/furni-1.0.0/Frontend/views/favicon.png">
 
-    <title>Sign Up Form</title>
+    <link rel="shortcut icon" href="../Frontend/views/favicon.png">
+
+    <title>FurniEra | Sign In</title>
 
     <!-- Font Icon -->
     <link rel="stylesheet" href="fonts/material-icon/css/material-design-iconic-font.min.css">
 
-    <!-- Main css -->
+    <!-- Main CSS -->
     <link rel="stylesheet" href="css/style.css">
-    
 </head>
+
 <body>
 
     <div class="main">
 
-        <!-- Sign in  Form -->
+        <!-- Sign In Form -->
         <section class="sign-in">
             <div class="container">
                 <div class="signin-content">
+
                     <div class="signin-image">
-                        <figure><img src="images/signin-image.jpg" alt="sing up image"></figure>
-                        <a href="Sign Up.html" class="signup-image-link">Create an account</a>
+                        <figure>
+                            <img src="images/signin-image.jpg" alt="Sign in">
+                        </figure>
+
+                        <a href="Sign Up.html" class="signup-image-link">
+                            Create an account
+                        </a>
                     </div>
 
                     <div class="signin-form">
+
                         <h2 class="form-title">Sign In</h2>
-                        <form method="POST" class="register-form" id="login-form" action="/furni-1.0.0/Frontend/views/index.html">
-                            <div class="form-group">
-                                <label for="your_name"><i class="zmdi zmdi-account material-icons-name"></i></label>
-                                <input type="text" name="your_name" id="your_name" placeholder="Your Name"/ required>
+
+                        <form method="POST" class="register-form" id="login-form">
+
+                            <!-- Authentication Message -->
+                            <div id="auth-message"
+                                 role="alert"
+                                 style="display:none;">
                             </div>
+
+                            <!-- Email -->
                             <div class="form-group">
-                                <label for="your_pass"><i class="zmdi zmdi-lock"></i></label>
-                                <input type="password" name="your_pass" id="your_pass" placeholder="Password"/ required>
+                                <label for="your_email">
+                                    <i class="zmdi zmdi-email"></i>
+                                </label>
+
+                                <input type="email"
+                                       name="your_email"
+                                       id="your_email"
+                                       placeholder="Your Email"
+                                       autocomplete="email"
+                                       required>
                             </div>
+
+                            <!-- Password -->
                             <div class="form-group">
-                                <input type="checkbox" name="remember-me" id="remember-me" class="agree-term" />
-                                <label for="remember-me" class="label-agree-term"><span><span></span></span>Remember me</label>
+                                <label for="your_pass">
+                                    <i class="zmdi zmdi-lock"></i>
+                                </label>
+
+                                <input type="password"
+                                       name="your_pass"
+                                       id="your_pass"
+                                       placeholder="Password"
+                                       autocomplete="current-password"
+                                       required>
                             </div>
+
+                            <!-- Remember Me -->
+                            <div class="form-group">
+
+                                <input type="checkbox"
+                                       name="remember-me"
+                                       id="remember-me"
+                                       class="agree-term">
+
+                                <label for="remember-me"
+                                       class="label-agree-term">
+                                    <span><span></span></span>
+                                    Remember me
+                                </label>
+
+                            </div>
+
+                            <!-- Login Button -->
                             <div class="form-group form-button">
-                                <input type="submit" name="signin" id="signin" class="form-submit" value="Log in"/>
+
+                                <input type="submit"
+                                       name="signin"
+                                       id="signin"
+                                       class="form-submit"
+                                       value="Log in">
+
                             </div>
+
                         </form>
-                        <div class="social-login">
-                            <span class="social-label">Or login with</span>
-                            <ul class="socials">
-                                <li><a href="#"><i class="display-flex-center zmdi zmdi-facebook"></i></a></li>
-                                <li><a href="#"><i class="display-flex-center zmdi zmdi-twitter"></i></a></li>
-                                <li><a href="#"><i class="display-flex-center zmdi zmdi-google"></i></a></li>
-                            </ul>
-                        </div>
+
+                        <!-- Return to FurniEra -->
+                        <a href="../Frontend/views/index.html#home"
+                           class="signup-image-link">
+                            Back to FurniEra
+                        </a>
+
                     </div>
+
                 </div>
             </div>
         </section>
 
     </div>
 
-    <!-- JS -->
+    <!-- JavaScript -->
     <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="js/main.js"></script>
 
-    <script>
-        // Function to toggle between Sign Up and Sign In forms
-        function toggleForms(formType) {
-            // Hide both forms
-            document.getElementById('signup-section').style.display = 'none';
-            document.getElementById('signin-section').style.display = 'none';
+    <!-- FurniEra API Client -->
+    <script src="../Frontend/js/api.js"></script>
 
-            // Show the selected form
-            if (formType === 'signup') {
-                document.getElementById('signup-section').style.display = 'block';
-            } else {
-                document.getElementById('signin-section').style.display = 'block';
-            }
-        }
+    <!-- Authentication Service -->
+    <script src="../Frontend/js/auth.js"></script>
 
-        // Default state - show the Sign Up form
-        document.addEventListener('DOMContentLoaded', function() {
-            toggleForms('signup');
-        });
-    </script>
-</body><!-- This templates was made by Colorlib (https://colorlib.com) -->
+    <!-- Authentication Form Controller -->
+    <script src="js/auth-forms.js"></script>
+
+</body>
+
+<!-- This template was made by Colorlib (https://colorlib.com) -->
+
 </html>

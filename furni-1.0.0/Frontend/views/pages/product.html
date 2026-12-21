@@ -1,0 +1,149 @@
+<!-- Start Hero Section -->
+<div class="hero">
+    <div class="container">
+        <div class="row justify-content-between">
+
+            <div class="col-lg-5">
+                <div class="intro-excerpt">
+                    <h1>Product Details</h1>
+                    <p class="mb-4">
+                        Discover quality, comfort and timeless
+                        design in every piece.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="hero-img-wrap">
+                    <img src="../images/couch.png"
+                         class="img-fluid"
+                         alt="Furniture">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- End Hero Section -->
+<div class="container py-5">
+
+    <a href="#shop" class="btn btn-outline-dark mb-4">
+        Back to Shop
+    </a>
+
+    <div id="product-message" role="status"></div>
+
+    <div class="product-container" id="product-content">
+
+        <div class="product-image">
+            <img id="detail-image" alt="Product">
+        </div>
+
+        <div class="product-details">
+
+            <h1 id="detail-name"></h1>
+
+            <p class="price" id="detail-price"></p>
+
+            <p class="description"
+               id="detail-description"></p>
+
+            <p id="detail-stock"></p>
+
+            <div class="mb-3">
+                <label for="detail-quantity">Quantity</label>
+
+                <input type="number"
+                       id="detail-quantity"
+                       class="form-control"
+                       value="1"
+                       min="1"
+                       style="max-width: 100px;">
+            </div>
+
+            <button id="detail-add-to-cart"
+                    class="add-to-cart"
+                    type="button"
+                    disabled>
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+    <!-- Customer Reviews -->
+    <div class="container pb-5">
+        <div id="product-reviews"
+            class="bg-white border rounded p-4 p-md-5">
+
+            <h2 class="mb-3">Customer Reviews</h2>
+
+            <div id="review-summary" class="mb-4">
+                Loading reviews...
+            </div>
+
+            <div id="review-message" role="status"></div>
+
+            <div id="review-list" class="mb-4"></div>
+
+            <hr>
+
+            <div id="review-login-message" class="d-none">
+                <p>Please sign in to write a review.</p>
+
+                <a href="../../colorlib-regform-7/Sign In.html"
+                class="btn btn-primary">
+                    Sign In
+                </a>
+            </div>
+
+            <form id="review-form" class="d-none">
+
+                <h3 id="review-form-title" class="mb-4">
+                    Write a Review
+                </h3>
+
+                <input type="hidden" id="review-id">
+
+                <div class="mb-3">
+                    <label for="review-rating">Rating</label>
+
+                    <select id="review-rating"
+                            class="form-select"
+                            required>
+                        <option value="5">★★★★★ Excellent</option>
+                        <option value="4">★★★★ Very Good</option>
+                        <option value="3">★★★ Good</option>
+                        <option value="2">★★ Fair</option>
+                        <option value="1">★ Poor</option>
+                    </select>
+                </div>
+
+                <div class="mb-4">
+                    <label for="review-comment">Your Review</label>
+
+                    <textarea id="review-comment"
+                            class="form-control"
+                            rows="4"
+                            maxlength="1000"
+                            placeholder="Share your experience with this product..."></textarea>
+                </div>
+
+                <button type="submit"
+                        id="review-submit"
+                        class="btn btn-primary">
+                    Submit Review
+                </button>
+
+                <button type="button"
+                        id="review-cancel"
+                        class="btn btn-outline-dark d-none">
+                    Cancel Editing
+                </button>
+
+            </form>
+        </div>
+    </div>
+    <!-- End Customer Reviews -->
+
+</div>

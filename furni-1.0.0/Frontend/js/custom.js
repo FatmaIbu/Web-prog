@@ -325,11 +325,7 @@
     // 7. INITIALIZE PAGE FEATURES
     function initializePageFeatures() {
         initTestimonialSlider();
-        initProductFilters();
-        initQuantityButtons();
-        initAddToCartButtons();
         initContactForm();
-        initCart();
     }
 
     // Make this function available to app.js

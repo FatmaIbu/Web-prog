@@ -1,4 +1,3 @@
-
 $(document).ready(function () {
 
     const app = $.spapp({
@@ -7,9 +6,18 @@ $(document).ready(function () {
         pageNotFound: false
     });
 
-    function initializeFeatures() {
+    function initializePage(page) {
+
         if (typeof window.initializePageFeatures === "function") {
             window.initializePageFeatures();
+        }
+
+        if (typeof window.updateAccountNavigation === "function") {
+        window.updateAccountNavigation();
+        }
+
+        if (typeof window.initializeDynamicPage === "function") {
+            window.initializeDynamicPage(page);
         }
     }
 
@@ -20,33 +28,42 @@ $(document).ready(function () {
         "blog",
         "contact",
         "cart",
-        "checkout"
+        "checkout",
+        "product",
+        "profile",
+        "orders",
+        "admin",
     ];
 
     pages.forEach(function (page) {
+
         app.route({
             view: page,
             load: "pages/" + page + ".html",
 
             onCreate: function () {
-                initializeFeatures();
+                initializePage(page);
             },
 
             onReady: function () {
-                // Page already loaded; no need to initialize again.
+                initializePage(page);
             }
         });
+
     });
 
     function updateActiveNav() {
+
         const currentPage = window.location.hash || "#home";
 
         $(".custom-navbar-nav li").removeClass("active");
 
         $(".custom-navbar-nav a").each(function () {
+
             if ($(this).attr("href") === currentPage) {
                 $(this).closest("li").addClass("active");
             }
+
         });
     }
 

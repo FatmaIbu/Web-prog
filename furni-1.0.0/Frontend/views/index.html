@@ -52,8 +52,65 @@ Template Author: Untree.co
 										</ul>
 		
 										<ul class="custom-navbar-cta navbar-nav mb-2 mb-md-0 ms-5">
-											<li><a class="nav-link" href="/furni-1.0.0/colorlib-regform-7/Sign In.html"><img src="../images/user.svg" alt="User"></a></li>
-											<li><a class="nav-link" href="#cart" ><img src="../images/cart.svg" alt="Cart"></a></li>
+
+											<li id="guest-nav">
+												<a class="nav-link"
+												href="../../colorlib-regform-7/Sign In.html">
+													<img src="../images/user.svg" alt="Login">
+												</a>
+											</li>
+
+											<li id="user-nav" class="nav-item dropdown d-none">
+												<a class="nav-link"
+												href="#profile"
+												id="user-menu">
+
+													<img src="../images/user.svg" alt="My Profile">
+													<span id="nav-user-name"></span>
+												</a>
+
+												<ul class="dropdown-menu dropdown-menu-end"
+													aria-labelledby="userDropdown">
+
+													<li>
+														<a class="dropdown-item text-dark" href="#profile">
+															My Profile
+														</a>
+													</li>
+
+													<li>
+														<a class="dropdown-item text-dark" href="#orders">
+															My Orders
+														</a>
+													</li>
+
+													<li id="admin-link" class="d-none">
+														<a class="dropdown-item text-dark" href="#admin">
+															Admin Dashboard
+														</a>
+													</li>
+
+													<li>
+														<hr class="dropdown-divider">
+													</li>
+
+													<li>
+														<a class="dropdown-item text-danger"
+														href="#" id="logout-btn">
+															Logout
+														</a>
+													</li>
+
+												</ul>
+											</li>
+
+											<li>
+												<a class="nav-link" href="#cart">
+													<img src="../images/cart.svg" alt="Cart">
+													<span id="cart-count">0</span>
+												</a>
+											</li>
+
 										</ul>
 									</div>
 								</div>	
@@ -74,6 +131,10 @@ Template Author: Untree.co
 			<section id="contact" data-load="pages/contact.html"></section>
 			<section id="cart" data-load="pages/cart.html"></section>
 			<section id="checkout" data-load="pages/checkout.html"></section>
+			<section id="product" data-load="pages/product.html"></section>
+			<section id="profile" data-load="pages/profile.html"></section>
+			<section id="orders" data-load="pages/orders.html"></section>
+			<section id="admin" data-load="pages/admin.html"></section>
 		</main>
 		<!-- End SPA Content -->
 
@@ -184,9 +245,22 @@ Template Author: Untree.co
 
 		<script src="../js/bootstrap.bundle.min.js"></script>
 		<script src="../js/tiny-slider.js"></script>
-		<script src="../js/custom.js"></script><script src="https://code.jquery.com/jquery-3.1.0.min.js" integrity="sha256-cCueBR6CsyA4/9szpPfrX3s49M9vUU5BgtiJj06wt/s=" crossorigin="anonymous"></script>
+
+		<script src="../../colorlib-regform-7/vendor/jquery/jquery.min.js"></script>
+
 		<script src="../js/jquary.spapp.js"></script>
-<script src="../js/app.js"></script>
+
+		<script src="../js/api.js"></script>
+		<script src="../js/auth.js"></script>
+		<script src="../js/custom.js"></script>
+		<script src="../js/navigation.js"></script>
+		<script src="../js/cart.js"></script>
+		<script src="../js/checkout.js"></script>
+		<script src="../js/account.js"></script>
+		<script src="../js/catalog.js"></script>
+		<script src="../js/reviews.js"></script>
+		<script src="../js/admin.js"></script>
+		<script src="../js/app.js"></script>
 	</body>
 
 </html>

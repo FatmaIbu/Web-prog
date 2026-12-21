@@ -1,8 +1,6 @@
-
 <?php
 
-require_once __DIR__ . '/../dao/UserDao.php';
-
+require_once __DIR__ . '/../services/UserService.php';
 use Firebase\JWT\JWT;
 use Firebase\JWT\Key;
 
@@ -38,14 +36,25 @@ class AuthMiddleware
             throw new UnexpectedValueException('Invalid token claims');
         }
 
-        $userDao = new UserDao();
-        $user = $userDao->getById((int) $decoded->sub);
+        $userService = new UserService(new UserDao());
 
-        if (!$user) {
+        try {
+            $user = $userService->getById((int) $decoded->sub);
+        } catch (OutOfBoundsException $e) {
             throw new UnexpectedValueException('User no longer exists');
         }
 
         Flight::set('user', $user);
+
+        return $user;
+    }
+    public static function requireAdmin(): array
+    {
+        $user = self::requireUser();
+
+        if ($user['role'] !== 'admin') {
+            throw new DomainException('Access denied');
+        }
 
         return $user;
     }

@@ -1,0 +1,118 @@
+<div class="hero">
+    <div class="container">
+        <div class="row justify-content-between">
+            <div class="col-lg-5">
+                <div class="intro-excerpt">
+                    <h1>My Profile</h1>
+                    <p>Manage your FurniEra account.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="hero-img-wrap">
+                    <img src="../images/couch.png"
+                         class="img-fluid" alt="Furniture">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="untree_co-section">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-3 mb-4">
+
+                <div class="list-group">
+
+                    <a href="#profile"
+                    class="list-group-item list-group-item-action active">
+                        My Profile
+                    </a>
+
+                    <a href="#orders"
+                    class="list-group-item list-group-item-action">
+                        My Orders
+                    </a>
+
+                    <a href="#admin"
+                    class="list-group-item list-group-item-action account-admin-link d-none">
+                        Admin Dashboard
+                    </a>
+
+                    <a href="#shop"
+                    class="list-group-item list-group-item-action">
+                        Continue Shopping
+                    </a>
+
+                    <a href="#"
+                    class="list-group-item list-group-item-action text-danger account-logout d-none">
+                        Logout
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-9">
+                <div class="bg-white border rounded p-4 p-lg-5">
+
+                    <h2 class="text-black mb-4">
+                        Account Information
+                    </h2>
+
+                    <div id="profile-message" role="status"></div>
+
+                    <form id="profile-form">
+
+                        <div class="mb-3">
+                            <label for="profile-name">
+                                Full Name
+                            </label>
+                            <input type="text"
+                                   id="profile-name"
+                                   class="form-control"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="profile-email">
+                                Email Address
+                            </label>
+                            <input type="email"
+                                   id="profile-email"
+                                   class="form-control"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Account Role</label>
+                            <input type="text"
+                                   id="profile-role"
+                                   class="form-control"
+                                   readonly>
+                        </div>
+
+                        <div class="mb-4">
+                            <label>Member Since</label>
+                            <input type="text"
+                                   id="profile-created"
+                                   class="form-control"
+                                   readonly>
+                        </div>
+
+                        <button type="submit"
+                                id="save-profile"
+                                class="btn btn-black"
+                                disabled>
+                            Save Changes
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

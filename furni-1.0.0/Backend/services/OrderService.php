@@ -1,4 +1,3 @@
-
 <?php
 
 require_once __DIR__ . '/../dao/OrderDao.php';
@@ -21,6 +20,17 @@ class OrderService {
 
     public function getAll(): array {
         return $this->dao->getAll();
+    }
+    
+    public function getByUserId(int $userId): array
+    {
+        if ($userId <= 0) {
+            throw new InvalidArgumentException(
+                "Invalid user ID"
+            );
+        }
+
+        return $this->dao->getByUserId($userId);
     }
 
     public function getById(int $id): array {
